@@ -39,6 +39,7 @@ export function MakharijPage({ language, audio }) {
       arabic: card.letter,
       label: `${card.letter} (${card.nameEn})`,
       nameEn: card.nameEn,
+      speechFallback: `${card.nameEn}. ${card.makhrajEn}`,
       audioUrl: card.audioUrl,
       speechText: card.speechText,
     });

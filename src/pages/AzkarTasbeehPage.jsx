@@ -423,6 +423,8 @@ export function AzkarTasbeehPage({
                             arabic: zikr.arabic,
                             label: zikr.titleEn,
                             nameEn: zikr.titleEn,
+                            transliteration: zikr.transliteration,
+                            english: zikr.english,
                             audioUrl: zikr.audioUrl,
                             speechText: zikr.arabic,
                           })

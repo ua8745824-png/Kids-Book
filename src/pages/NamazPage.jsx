@@ -37,6 +37,8 @@ export function NamazPage({ language, audio }) {
       arabic: item.arabic,
       label: item.titleEn || item.label || 'Namaz Recitation',
       nameEn: item.titleEn,
+      transliteration: item.transliteration,
+      english: item.english,
       audioUrl: item.audioUrl,
       speechText: item.arabic,
     });

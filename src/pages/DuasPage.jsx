@@ -166,17 +166,20 @@ export function DuasPage({
                             arabic: dua.arabic,
                             label: dua.titleEn,
                             nameEn: dua.titleEn,
+                            transliteration: dua.transliteration,
+                            english: dua.english,
                             audioUrl: dua.audioUrl,
                             speechText: dua.arabic,
                           })
                         }
-                        className={`rounded-xl p-2 text-white transition ${
+                        className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-bold text-white transition ${
                           isPlaying ? 'bg-gold-muted' : 'bg-emerald-primary hover:bg-emerald-deep'
                         }`}
                         title="Play Dua Audio"
                         aria-label="Play Dua Audio"
                       >
                         <Volume2 className="h-4 w-4" />
+                        <span>{isPlaying ? 'Playing' : 'Listen'}</span>
                       </button>
 
                       <button

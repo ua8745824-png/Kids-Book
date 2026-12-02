@@ -76,7 +76,7 @@ export const NAMAZ_STEPS = [
     transliteration: 'Al-hamdu lillahi Rabbil-‘alamin. Ar-Rahmanir-Rahim. Maliki yawmid-din. Iyyaka na‘budu wa iyyaka nasta‘in. Ihdinas-siratal-mustaqim. Siratal-ladhina an‘amta ‘alayhim ghayril-maghdubi ‘alayhim wa lad-daallin.',
     urdu: 'تمام تعریفیں اللہ کے لیے ہیں جو تمام جہانوں کا رب ہے۔ نہایت مہربان، رحم والا۔ بدلے کے دن کا مالک۔ ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں۔ ہمیں سیدھا راستہ دکھا۔ ان لوگوں کا راستہ جن پر تو نے انعام کیا، نہ کہ جن پر غضب ہوا اور نہ گمراہوں کا۔',
     english: 'All praise is due to Allah, Lord of the worlds. The Most Gracious, the Most Merciful. Master of the Day of Judgment. You alone we worship and You alone we ask for help. Guide us to the straight path — the path of those upon whom You have bestowed favor, not of those who earned anger or went astray.',
-    audioUrl: '/assets/audio/namaz/fatiha.mp3',
+    audioUrl: 'https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/1.mp3',
   },
   {
     id: 'step-ruku',
@@ -264,6 +264,7 @@ export const NAMAZ_AUDIO_RECITATIONS = [
     titleEn: 'Sana (Subhanaka Allahumma)',
     titleUr: 'ثناء',
     arabic: 'سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالٰى جَدُّكَ وَلَا إِلٰهَ غَيْرُكَ',
+    transliteration: 'Subhanaka Allahumma wa bihamdika, wa tabarakasmuka, wa taala jadduka, wa la ilaha ghayruk.',
     audioUrl: '/assets/audio/namaz/sana.mp3',
   },
   {
@@ -271,27 +272,31 @@ export const NAMAZ_AUDIO_RECITATIONS = [
     titleEn: 'Surah Al-Fatiha',
     titleUr: 'سورۃ الفاتحہ',
     arabic: 'بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ ۞ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ ۞ الرَّحْمٰنِ الرَّحِيمِ ۞ مَالِكِ يَوْمِ الدِّينِ ۞ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۞ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۞ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ',
-    audioUrl: '/assets/audio/namaz/fatiha.mp3',
+    transliteration: 'Bismillahir-Rahmanir-Rahim. Al-hamdu lillahi Rabbil-alamin. Ar-Rahmanir-Rahim. Maliki yawmid-din. Iyyaka nabudu wa iyyaka nastain. Ihdinas-siratal-mustaqim. Siratal-ladhina anamta alayhim ghayril-maghdubi alayhim wa lad-daallin.',
+    audioUrl: 'https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/1.mp3',
   },
   {
     id: 'rec-ikhlas',
     titleEn: 'Surah Al-Ikhlas (Short Surah)',
     titleUr: 'سورۃ الاخلاص',
     arabic: 'قُلْ هُوَ اللّٰهُ أَحَدٌ ۞ اللّٰهُ الصَّمَدُ ۞ لَمْ يَلِدْ وَلَمْ يُولَدْ ۞ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ',
-    audioUrl: '/assets/audio/namaz/ikhlas.mp3',
+    transliteration: 'Qul HuwAllahu Ahad. Allahus-Samad. Lam yalid wa lam yulad. Wa lam yakul-lahu kufuwan ahad.',
+    audioUrl: 'https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/112.mp3',
   },
   {
     id: 'rec-kawthar',
     titleEn: 'Surah Al-Kawthar (Short Surah)',
     titleUr: 'سورۃ الکوثر',
     arabic: 'إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۞ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۞ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ',
-    audioUrl: '/assets/audio/namaz/kawthar.mp3',
+    transliteration: 'Inna ataynakal-Kawthar. Fasalli li-Rabbika wanhar. Inna shani-aka huwal-abtar.',
+    audioUrl: 'https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/108.mp3',
   },
   {
     id: 'rec-tashahhud',
     titleEn: 'Tashahhud (At-Tahiyyat)',
     titleUr: 'تشہد (التحیات)',
     arabic: 'التَّحِيَّاتُ لِلّٰهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ ۞ السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ ۞ السَّلَامُ عَلَيْنَا وَعَلٰى عِبَادِ اللّٰهِ الصَّالِحِينَ ۞ أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ',
+    transliteration: 'At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu alayka ayyuhan-Nabiyyu wa rahmatullahi wa barakatuh. As-salamu alayna wa ala ibadillahis-salihin. Ash-hadu alla ilaha illallahu wa ash-hadu anna Muhammadan abduhu wa rasuluh.',
     audioUrl: '/assets/audio/namaz/tashahhud.mp3',
   },
   {
@@ -299,6 +304,7 @@ export const NAMAZ_AUDIO_RECITATIONS = [
     titleEn: 'Durood-e-Ibrahim',
     titleUr: 'درودِ ابراہیمی',
     arabic: 'اللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاهِيمَ وَعَلٰى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ۞ اللّٰهُمَّ بَارِكْ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلٰى إِبْرَاهِيمَ وَعَلٰى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ',
+    transliteration: 'Allahumma salli ala Muhammadin wa ala aali Muhammadin kama sallayta ala Ibrahima wa ala aali Ibrahima innaka Hamidum-Majid. Allahumma barik ala Muhammadin wa ala aali Muhammadin kama barakta ala Ibrahima wa ala aali Ibrahima innaka Hamidum-Majid.',
     audioUrl: '/assets/audio/namaz/durood.mp3',
   },
   {
@@ -306,6 +312,7 @@ export const NAMAZ_AUDIO_RECITATIONS = [
     titleEn: 'Dua-e-Masura',
     titleUr: 'دعائے ماثورہ',
     arabic: 'اللّٰهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ',
+    transliteration: 'Allahumma inni zalamtu nafsi zulman kathiran wa la yaghfirudh-dhunuba illa Anta, faghfir li maghfiratan min indika warhamni, innaka Antal-Ghafurur-Rahim.',
     audioUrl: '/assets/audio/namaz/masura.mp3',
   },
 ];

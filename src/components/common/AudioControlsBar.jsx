@@ -1,5 +1,13 @@
 import React from 'react';
-import { Play, Pause, Square, Repeat, Volume2, Gauge } from 'lucide-react';
+import { Play, Pause, Square, Repeat, Volume2, Gauge, MessageSquareText } from 'lucide-react';
+
+const MODE_LABELS = {
+  custom: 'Qari / Studio Audio',
+  'arabic-tts': 'Arabic Voice',
+  'phonetic-tts': 'Pronunciation Reader',
+  tone: 'Audio Tone',
+  idle: 'Ready',
+};
 
 export function AudioControlsBar({ audio, className = '' }) {
   const {
@@ -10,6 +18,8 @@ export function AudioControlsBar({ audio, className = '' }) {
     setPlaybackRate,
     isLooping,
     setIsLooping,
+    readMeaning,
+    setReadMeaning,
     audioMode,
     togglePlayPause,
     stopAll,
@@ -37,7 +47,7 @@ export function AudioControlsBar({ audio, className = '' }) {
               {activeItem.arabic || activeItem.label}
             </span>
             <span className="rounded-full bg-gold-light px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-gold-warm dark:bg-amber-900/40 dark:text-amber-300">
-              {audioMode === 'custom' ? 'Studio MP3' : 'Speech Guide'}
+              {MODE_LABELS[audioMode] || 'Audio Guide'}
             </span>
           </div>
           <p className="truncate text-xs text-slate-500 dark:text-slate-400">
@@ -87,6 +97,20 @@ export function AudioControlsBar({ audio, className = '' }) {
         >
           <Repeat className="h-3.5 w-3.5" />
           <span>Repeat</span>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => setReadMeaning(!readMeaning)}
+          className={`inline-flex items-center gap-1 rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+            readMeaning
+              ? 'border-emerald-primary bg-emerald-soft text-emerald-primary dark:border-emerald-400 dark:bg-emerald-950/50 dark:text-emerald-300'
+              : 'border-ivory-300 text-slate-600 hover:bg-ivory-200 dark:border-night-border dark:text-slate-300 dark:hover:bg-night-surface'
+          }`}
+          title="Also read English meaning aloud after Dua / Recitation"
+        >
+          <MessageSquareText className="h-3.5 w-3.5" />
+          <span>+ Meaning</span>
         </button>
 
         <div className="inline-flex items-center rounded-xl border border-ivory-300 bg-ivory-100 p-0.5 dark:border-night-border dark:bg-night-surface">
